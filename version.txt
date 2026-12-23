@@ -1,3 +1,3 @@
-version: 0.6.5
-release_date: 2026-12-22
+version: 0.6.6
+release_date: 2026-12-23
 notes: Profile type dependent UI
